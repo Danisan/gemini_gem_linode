@@ -1,0 +1,4 @@
+Ign:1 http://archive.debian.org/debian stretch InRelease
+Hit:2 http://archive.debian.org/debian-security stretch/updates InRelease
+Hit:3 http://archive.debian.org/debian stretch Release
+Reading package lists...
